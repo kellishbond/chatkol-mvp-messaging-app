@@ -1,0 +1,16 @@
+export const Colors = {
+  background: '#0D1B2A',
+  surface: '#12243B',
+  primary: '#00D8FF',
+  primaryDark: '#00B4D8',
+  text: '#FFFFFF',
+  textSecondary: '#8C9AB8',
+  textDark: '#0D1B2A',
+  online: '#00D8FF',
+  offline: '#5D6E8B',
+  bubbleMe: '#00D8FF',
+  bubbleThem: '#12243B',
+  border: '#1A2A44',
+  searchBg: '#11253B',
+  inputBg: '#11253B',
+};
